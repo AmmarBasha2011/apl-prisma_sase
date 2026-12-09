@@ -1,20 +1,20 @@
 {
-  "name": "prisma_sase",
-  "package": "prisma_sase",
-  "version": "1.0.0",
-  "title": "مكتبة prisma_sase — مكتبة prisma_sase للغة APL للغة APL",
-  "description": "مكتبة prisma_sase للغة APL. كلمات عربية للغة APL تلف حزمة prisma_sase.",
-  "entry": "prisma_sase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prisma_sase"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prisma_sase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prisma_sase"
+ "name": "prisma_sase",
+ "package": "prisma_sase",
+ "version": "1.0.0",
+ "title": "مكتبة prisma_sase للغة APL",
+ "description": "مكتبة prisma_sase للغة APL. كلمات عربية للغة APL تلف حزمة prisma_sase.",
+ "entry": "prisma_sase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prisma_sase"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prisma_sase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prisma_sase"
 }
