@@ -3,7 +3,7 @@
  "package": "prisma_sase",
  "version": "1.0.0",
  "title": "مكتبة prisma_sase للغة APL",
- "description": "مكتبة prisma_sase للغة APL. كلمات عربية للغة APL تلف حزمة prisma_sase.",
+ "description": "إدارة شبكات SASE عبر واجهاتها بأسماء عربية: الرموز والطلبات والشهادات.",
  "entry": "prisma_sase_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
